@@ -4,3 +4,5 @@ another bug detected and fixed.
 fourth bug fixed
 
 fifth bug fixed
+
+another for pink
