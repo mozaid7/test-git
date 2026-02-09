@@ -10,4 +10,5 @@ add footer note
 
 another section
 
+changes in file2
 
